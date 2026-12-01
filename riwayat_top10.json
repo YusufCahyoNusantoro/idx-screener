@@ -1,13 +1,4 @@
 {
- "2026-11-17": [
-  "AALI",
-  "INTP",
-  "IDEA",
-  "DEWI",
-  "MPMX",
-  "ANDI",
-  "SEMA"
- ],
  "2026-11-18": [
   "DEWI",
   "INTP",
@@ -81,5 +72,12 @@
   "ASGR",
   "IDEA",
   "INDF"
+ ],
+ "2026-12-01": [
+  "INDF",
+  "TMPO",
+  "AYAM",
+  "INTP",
+  "LSIP"
  ]
 }
