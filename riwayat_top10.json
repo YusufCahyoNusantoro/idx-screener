@@ -1,13 +1,4 @@
 {
- "2026-11-24": [
-  "ASGR",
-  "INDF",
-  "BDMN",
-  "MPMX",
-  "DEWI",
-  "INTP",
-  "LSIP"
- ],
  "2026-11-25": [
   "INTP",
   "DEWI",
@@ -71,6 +62,12 @@
   "UNIQ",
   "AYAM",
   "INDF",
+  "INTP"
+ ],
+ "2026-12-08": [
+  "INDF",
+  "UNIQ",
+  "AYAM",
   "INTP"
  ]
 }
