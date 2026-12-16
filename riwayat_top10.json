@@ -1,9 +1,4 @@
 {
- "2026-12-02": [
-  "AYAM",
-  "INDF",
-  "INTP"
- ],
  "2026-12-03": [
   "AYAM",
   "INDF",
@@ -61,5 +56,13 @@
   "INDF",
   "INTP",
   "POLA"
+ ],
+ "2026-12-16": [
+  "MKAP",
+  "GULA",
+  "POLA",
+  "INTP",
+  "AYAM",
+  "INDF"
  ]
 }
